@@ -1,1 +1,1 @@
-
+Este projeto foi desenvolvido em linguagem C e tem como objetivo organizar a fila de atendimento de uma clínica. O sistema permite cadastrar pacientes, gerar senhas automaticamente, classificar cada um de acordo com sua prioridade (urgente, preferencial ou normal), chamar o próximo paciente e finalizar o atendimento. Também possui um painel que mostra as senhas e a quantidade de pessoas aguardando. O objetivo foi colocar em prática os conhecimentos de programação, utilizando funções, estruturas, vetores e filas.
